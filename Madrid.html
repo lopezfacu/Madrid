@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Madrid en 1 día</title>
+
+<style>
+body {
+  font-family: -apple-system, BlinkMacSystemFont, Arial;
+  background:#f2f2f2;
+  margin:0;
+  padding:0;
+}
+
+.header {
+  position:sticky;
+  top:0;
+  background:white;
+  padding:15px;
+  box-shadow:0 2px 6px rgba(0,0,0,0.1);
+  text-align:center;
+  z-index:10;
+}
+
+.main-btn {
+  width:100%;
+  padding:15px;
+  font-size:18px;
+  border:none;
+  border-radius:10px;
+  background:#28a745;
+  color:white;
+  font-weight:bold;
+}
+
+.container {
+  padding:15px;
+}
+
+.card {
+  background:white;
+  padding:15px;
+  margin-bottom:12px;
+  border-radius:12px;
+  box-shadow:0 2px 6px rgba(0,0,0,0.08);
+}
+
+h2 {
+  margin:0 0 5px 0;
+  font-size:18px;
+}
+
+.meta {
+  color:#666;
+  font-size:14px;
+  margin-bottom:10px;
+}
+
+button {
+  width:100%;
+  padding:12px;
+  border:none;
+  border-radius:8px;
+  background:#007BFF;
+  color:white;
+  font-size:15px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="header">
+  <button class="main-btn"
+  onclick="window.open('https://www.google.com/maps/dir/?api=1&origin=Barajas+Madrid&destination=Barajas+Madrid&waypoints=Parque+del+Retiro+Madrid|Puerta+de+Alcalá+Madrid|Plaza+de+Cibeles+Madrid|Círculo+de+Bellas+Artes+Madrid|Fuente+de+Neptuno+Madrid|Puerta+del+Sol+Madrid|Plaza+Mayor+Madrid|Palacio+Real+Madrid|Catedral+de+la+Almudena|Templo+de+Debod|Gran+Vía+Madrid|Plaza+de+Toros+Las+Ventas+Madrid')">
+  📍 Madrid en 1 día
+  </button>
+</div>
+
+<div class="container">
+
+<div class="card">
+  <h2>Inicio: Barajas (Hotel)</h2>
+  <p class="meta">🕗 08:30 | 🚇 Metro L8 → Nuevos Ministerios + conexión</p>
+  <button onclick="window.open('https://www.google.com/maps?q=Barajas+Metro+Madrid')">Ver ubicación</button>
+</div>
+
+<div class="card">
+  <h2>1. Parque del Retiro</h2>
+  <p class="meta">🕘 09:15 - 10:30 | 🚇 45 min</p>
+  <button onclick="window.open('https://www.google.com/maps?q=Parque+del+Retiro+Madrid')">Abrir</button>
+</div>
+
+<div class="card">
+  <h2>2. Puerta de Alcalá</h2>
+  <p class="meta">🕥 10:35 | 🚶 5 min</p>
+  <button onclick="window.open('https://www.google.com/maps?q=Puerta+de+Alcalá+Madrid')">Abrir</button>
+</div>
+
+<div class="card">
+  <h2>3. Plaza de Cibeles</h2>
+  <p class="meta">🕚 11:00 | 🚶 10 min</p>
+  <button onclick="window.open('https://www.google.com/maps?q=Plaza+de+Cibeles+Madrid')">Abrir</button>
+</div>
+
+<div class="card">
+  <h2>4. Círculo de Bellas Artes</h2>
+  <p class="meta">🕦 11:25 - 12:15 | 🚶 5 min</p>
+  <button onclick="window.open('https://www.google.com/maps?q=Círculo+de+Bellas+Artes+Madrid')">Abrir</button>
+</div>
+
+<div class="card">
+  <h2>5. Fuente de Neptuno + Congreso</h2>
+  <p class="meta">🕛 12:20 | 🚶 5 min</p>
+  <button onclick="window.open('https://www.google.com/maps?q=Fuente+de+Neptuno+Madrid')">Abrir</button>
+</div>
+
+<div class="card">
+  <h2>6. Puerta del Sol</h2>
+  <p class="meta">🕐 13:00 | 🚶 10 min</p>
+  <button onclick="window.open('https://www.google.com/maps?q=Puerta+del+Sol+Madrid')">Abrir</button>
+</div>
+
+<div class="card">
+  <h2>7. Plaza Mayor (almuerzo)</h2>
+  <p class="meta">🕜 13:30 - 14:30 | 🚶 5 min</p>
+  <button onclick="window.open('https://www.google.com/maps?q=Plaza+Mayor+Madrid')">Abrir</button>
+</div>
+
+<div class="card">
+  <h2>8. Palacio Real</h2>
+  <p class="meta">🕒 15:00 - 16:30 | 🚶 10 min</p>
+  <button onclick="window.open('https://www.google.com/maps?q=Palacio+Real+Madrid')">Abrir</button>
+</div>
+
+<div class="card">
+  <h2>9. Catedral de la Almudena</h2>
+  <p class="meta">🕟 16:30 | 🚶 2 min</p>
+  <button onclick="window.open('https://www.google.com/maps?q=Catedral+de+la+Almudena')">Abrir</button>
+</div>
+
+<div class="card">
+  <h2>10. Templo de Debod</h2>
+  <p class="meta">🕖 19:00 - atardecer | 🚶 15 min</p>
+  <button onclick="window.open('https://www.google.com/maps?q=Templo+de+Debod')">Abrir</button>
+</div>
+
+<div class="card">
+  <h2>11. Gran Vía</h2>
+  <p class="meta">🕘 noche | 🚶 15 min</p>
+  <button onclick="window.open('https://www.google.com/maps?q=Gran+Via+Madrid')">Abrir</button>
+</div>
+
+<div class="card">
+  <h2>12. Plaza de Toros de Las Ventas</h2>
+  <p class="meta">🚇 Metro desde Gran Vía | ⏱️ 20 min</p>
+  <button onclick="window.open('https://www.google.com/maps?q=Plaza+de+Toros+Las+Ventas+Madrid')">Abrir</button>
+</div>
+
+<div class="card">
+  <h2>Fin: regreso a Barajas</h2>
+  <p class="meta">🚇 Metro L2/L5 + conexión a L8 | ⏱️ 35-40 min</p>
+  <button onclick="window.open('https://www.google.com/maps?q=Barajas+Metro+Madrid')">Volver al hotel</button>
+</div>
+
+</div>
+
+</body>
+</html>
